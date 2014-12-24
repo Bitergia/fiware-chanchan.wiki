@@ -20,15 +20,22 @@ ChanChan app is a web application based in angularjs which uses a gateway offeri
 
 [Read API Rest implementation](https://github.com/Bitergia/fiware-chanchan/blob/master/server/app.js#L35) for all the details. Main topics are covered next.
 
+It is recommend to watch the video tutorial to understand the flow, play with the real application working from a vagrant image created and then follow the code pointers.
+
 ### How to authenticate users
-* Getting and auth token
-* Getting the access token
+* Getting the [auth token](https://github.com/Bitergia/fiware-chanchan/blob/master/server/routes/filabs.js#L50)
+* Getting the [access token](https://github.com/Bitergia/fiware-chanchan/blob/master/client/app/auth/auth.js#L36)
+* Getting [user info including roles](https://github.com/Bitergia/fiware-chanchan/blob/master/client/app/auth/auth.js#L39)
 
 ### How users are authorized
-* Sending the commands to Orion PEP Proxy
-* KeyPass checking
+* Sending the commands to [Orion PEP Proxy](https://github.com/Bitergia/fiware-chanchan/blob/master/server/routes/orion_pep.js#L121).
+* Orion PEP will use 'fiware-service','fiware-servicepath' and 'x-auth-token' to get the roles for the user and will send the action to be performed with the roles to KeyPass.
+* KeyPass will check the requested action against the user permitted actions derived from the user roles, and will authorize or not the operation.
 
 ### Using Orion Context Broker
-* Update a Context
-* Subscribe to context changes
+* [Update a Context](https://github.com/Bitergia/fiware-chanchan/blob/master/server/routes/orion.js#L101) with the entities attributes values.
+* [Subscribe to context changes to receive notifications] (https://github.com/Bitergia/fiware-chanchan/blob/master/server/routes/orion.js#L37).
 
+### Using CKAN
+
+There is [sample code](https://github.com/Bitergia/fiware-chanchan/blob/master/server/routes/ckan.js) on howto read organizations, organization details and resources details in order to build a basic CKAN browser in the web application to check the updates.
