@@ -2,6 +2,8 @@
 
 In order to simplify all the bootstrap for using the different FIWARE Generic Enablers needed to create basic authenticated and authorized applications using Orion Context Broker, all the download, compile, deploy, configure and integration steps has been automated using scripts, so you just need to work developing your application.
 
+[Follow basic steps to build the vagrant image](https://github.com/Bitergia/fiware-chanchan/blob/master/README.md).
+
 ## Creation scripts
 
 All the scripts used to create the platform from a basic Ubuntu 14.04 and CentOS 6.5 image are located at:
