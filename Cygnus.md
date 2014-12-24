@@ -2,8 +2,6 @@
 
 <em>WORK IN PROGRESS</em>
 
-In order to publish in CKAN using Orion Context Broker the cygnus plugin for Flume connector is needed.
-
 ## Introduction
 
 A plugin for Flume that provides the connection between Orion Context Broker and CKAN (and others).
