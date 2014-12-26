@@ -16,7 +16,7 @@ Start looking to [bootstrap.sh](https://github.com/Bitergia/fiware-chanchan/blob
 
 In order to adapt the platform to specific needs all the configuration is stored in a [single file](https://github.com/Bitergia/fiware-chanchan/blob/master/vagrant/scripts/variables.sh). It is only needed to fill the CKAN_API_KEY with the CKAN access token for your account. All the other configuration is optional and it is recommend not to modify it.
 
-## Understanding howto use the Generic Enablers
+## Understanding how to use the Generic Enablers
 
 ChanChan app is a web application based in angularjs which uses a gateway offering a REST API to access the different Generic Enablers (KeyRock and Orion).
 
