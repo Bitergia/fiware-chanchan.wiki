@@ -1,0 +1,31 @@
+- [[IDM KeyRock in Github|https://github.com/ging/fi-ware-idm]]
+- [[Catalog page from FIWARE|http://catalogue.fi-ware.org/enablers/identity-management-keyrock]]
+
+KeyRock is the identity management service used to authenticate users, store user profiles including roles and permissions and managing also applications.
+
+[[Scripts to install and configure|https://github.com/Bitergia/fiware-chanchan/tree/master/vagrant/scripts/idm]]
+
+**** Provisioned data for tests
+***** Users
+In the table below, /idm-server/ is the IDM hostname.  If using the default configuration for vagrant, this is idm.server.vagrant
+
+ | Email/Login         | Default password | Notes                                                                                      |
+ |---------------------+------------------+--------------------------------------------------------------------------------------------|
+ | chanchan@idm-server | ccadmin          | This is the first user created on IDM and it is used as administrator for the organizations |
+ | user.a@idm-server   | ..test           | This user has the publisher role for the Organization A                                    |
+ | user.b@idm-server   | ..test           | This user has the publisher role for the Organization B                                    |
+ | user.ab@idm-server  | ..test           | This user has the publisher role on both organizations                                     |
+ | user.0@idm-server   | ..test           | This user is not a member of either organization                                           |
+ | user.m@idm-server   | ..test           | This user is a member of both organizations, but without publishing permissions            |
+
+***** Organizations
+There are two organizations available for testing:
+- Organization A
+- Organization B
+
+***** Roles
+There are two custom roles available:
+- Member: this has no permissions and is used only to add users to the
+  application without any special permissions.
+- Publisher: this has the needed permissions to be able to publish
+  content on demo.ckan.org for the current organization.
